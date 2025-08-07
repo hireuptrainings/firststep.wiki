@@ -4,5 +4,4 @@
 * [User manual][usermanual]
 
 [home]: https://github.com/hireuptrainings/firststep/wiki/Home
-[New-Page]: https://github.com/hireuptrainings/firststep/wiki/New-Subpage
-[usermanual]: https://github.com/firststep/firststep/wiki/User-manual
+[usermanual]: https://github.com/hireuptrainings/firststep/wiki/User%E2%80%90manual
